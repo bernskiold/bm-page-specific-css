@@ -53,6 +53,6 @@
   },
   "devDependencies": {
     "@wordpress/env": "^12.2.0",
-    "@wordpress/scripts": "^37.2.0"
+    "@wordpress/scripts": "^37.3.0"
   }
 }
